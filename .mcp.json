@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "daily-ancestor": {
+      "type": "http",
+      "url": "https://dailyancestor.com/mcp"
+    }
+  }
+}
