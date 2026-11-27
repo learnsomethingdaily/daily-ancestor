@@ -1,0 +1,10 @@
+{
+  "name": "daily-ancestor",
+  "version": "1.0.0",
+  "description": "Words from old records and genealogy guides for reading historical documents.",
+  "mcpServers": {
+    "daily-ancestor": {
+      "httpUrl": "https://dailyancestor.com/mcp"
+    }
+  }
+}
